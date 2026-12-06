@@ -1,0 +1,1411 @@
+{
+ "catalogVersion": 1,
+ "categories": [
+  {
+   "id": "live-tv",
+   "sortOrder": 0,
+   "title": "Live TV",
+   "type": "live"
+  },
+  {
+   "id": "movies",
+   "sortOrder": 1,
+   "title": "Movies",
+   "type": "movie"
+  },
+  {
+   "id": "shows",
+   "sortOrder": 2,
+   "title": "Shows",
+   "type": "show"
+  }
+ ],
+ "generatedAt": "2026-12-06T03:42:41Z",
+ "items": [
+  {
+   "categoryId": "movies",
+   "description": "A newspaper editor uses every trick he knows to keep his star reporter \u2014 and ex-wife \u2014 from leaving the paper, in Howard Hawks' fast-talking screwball comedy.",
+   "durationMinutes": 92,
+   "genres": [
+    "Comedy",
+    "Romance"
+   ],
+   "id": "his-girl-friday",
+   "kind": "movie",
+   "license": {
+    "note": "Public domain in the United States; the copyright was not renewed.",
+    "rights": "public-domain",
+    "source": "Internet Archive",
+    "sourceUrl": "https://archive.org/details/his_girl_friday"
+   },
+   "posterUrl": "https://archive.org/services/img/his_girl_friday",
+   "stream": {
+    "type": "mp4",
+    "url": "https://archive.org/download/his_girl_friday/his_girl_friday_512kb.mp4"
+   },
+   "title": "His Girl Friday",
+   "verified": {
+    "checked": true,
+    "httpStatus": 206,
+    "lastCheckedAt": "2026-12-06T03:42:41Z"
+   },
+   "year": 1940
+  },
+  {
+   "categoryId": "movies",
+   "description": "Bela Lugosi stars as a Haitian voodoo master who turns a young bride into one of the walking dead, in the first feature-length zombie film.",
+   "durationMinutes": 67,
+   "genres": [
+    "Horror"
+   ],
+   "id": "white-zombie",
+   "kind": "movie",
+   "license": {
+    "note": "Public domain in the United States (marked public domain / PD license at the Internet Archive).",
+    "rights": "public-domain",
+    "source": "Internet Archive",
+    "sourceUrl": "https://archive.org/details/WhiteZombie"
+   },
+   "posterUrl": "https://archive.org/services/img/WhiteZombie",
+   "stream": {
+    "type": "mp4",
+    "url": "https://archive.org/download/WhiteZombie/White_Zombie_512kb.mp4"
+   },
+   "title": "White Zombie",
+   "verified": {
+    "checked": true,
+    "httpStatus": 206,
+    "lastCheckedAt": "2026-12-06T03:42:41Z"
+   },
+   "year": 1932
+  },
+  {
+   "categoryId": "movies",
+   "description": "A college student researching witchcraft checks into a fog-bound New England inn run by a centuries-old witch. Also released as The City of the Dead.",
+   "durationMinutes": 76,
+   "genres": [
+    "Horror"
+   ],
+   "id": "horror-hotel",
+   "kind": "movie",
+   "license": {
+    "note": "Public domain in the United States (marked public domain / PD license at the Internet Archive).",
+    "rights": "public-domain",
+    "source": "Internet Archive",
+    "sourceUrl": "https://archive.org/details/Horror_Hotel"
+   },
+   "posterUrl": "https://archive.org/services/img/Horror_Hotel",
+   "stream": {
+    "type": "mp4",
+    "url": "https://archive.org/download/Horror_Hotel/Horror_Hotel_512kb.mp4"
+   },
+   "title": "Horror Hotel",
+   "verified": {
+    "checked": true,
+    "httpStatus": 206,
+    "lastCheckedAt": "2026-12-06T03:42:41Z"
+   },
+   "year": 1960
+  },
+  {
+   "categoryId": "movies",
+   "description": "After surviving a car crash, a church organist is drawn to a deserted carnival pavilion and haunted by a silent, ghastly figure.",
+   "durationMinutes": 83,
+   "genres": [
+    "Horror",
+    "Thriller"
+   ],
+   "id": "carnival-of-souls",
+   "kind": "movie",
+   "license": {
+    "note": "Public domain in the United States (marked public domain / PD license at the Internet Archive).",
+    "rights": "public-domain",
+    "source": "Internet Archive",
+    "sourceUrl": "https://archive.org/details/CarnivalofSouls"
+   },
+   "posterUrl": "https://archive.org/services/img/CarnivalofSouls",
+   "stream": {
+    "type": "mp4",
+    "url": "https://archive.org/download/CarnivalofSouls/CarnivalOfSouls_512kb.mp4"
+   },
+   "title": "Carnival of Souls",
+   "verified": {
+    "checked": true,
+    "httpStatus": 206,
+    "lastCheckedAt": "2026-12-06T03:42:41Z"
+   },
+   "year": 1962
+  },
+  {
+   "categoryId": "movies",
+   "description": "Charles Dickens' A Christmas Carol: Ebenezer Scrooge is visited by three spirits on Christmas Eve in this early sound adaptation.",
+   "durationMinutes": 78,
+   "genres": [
+    "Drama",
+    "Family"
+   ],
+   "id": "scrooge-1935",
+   "kind": "movie",
+   "license": {
+    "note": "Public domain in the United States; the copyright was not renewed.",
+    "rights": "public-domain",
+    "source": "Internet Archive",
+    "sourceUrl": "https://archive.org/details/Scrooge_1935"
+   },
+   "posterUrl": "https://archive.org/services/img/Scrooge_1935",
+   "stream": {
+    "type": "mp4",
+    "url": "https://archive.org/download/Scrooge_1935/Scrooge_1935_512kb.mp4"
+   },
+   "title": "Scrooge",
+   "verified": {
+    "checked": true,
+    "httpStatus": 206,
+    "lastCheckedAt": "2026-12-06T03:42:41Z"
+   },
+   "year": 1935
+  },
+  {
+   "categoryId": "movies",
+   "description": "Vincent Price plays an eccentric millionaire who offers five guests $10,000 each to spend the night in a haunted house.",
+   "durationMinutes": 75,
+   "genres": [
+    "Horror",
+    "Thriller"
+   ],
+   "id": "house-on-haunted-hill",
+   "kind": "movie",
+   "license": {
+    "note": "Public domain in the United States; the copyright was not renewed.",
+    "rights": "public-domain",
+    "source": "Internet Archive",
+    "sourceUrl": "https://archive.org/details/House_On_Haunted_Hill.avi"
+   },
+   "posterUrl": "https://archive.org/services/img/House_On_Haunted_Hill.avi",
+   "stream": {
+    "type": "mp4",
+    "url": "https://archive.org/download/House_On_Haunted_Hill.avi/The_House_on_Haunted_Hill_512kb.mp4"
+   },
+   "title": "House on Haunted Hill",
+   "verified": {
+    "checked": true,
+    "httpStatus": 206,
+    "lastCheckedAt": "2026-12-06T03:42:41Z"
+   },
+   "year": 1959
+  },
+  {
+   "categoryId": "movies",
+   "description": "Roger Corman's cult comedy: a hapless flower-shop clerk raises a plant that talks \u2014 and eats people.",
+   "durationMinutes": 71,
+   "genres": [
+    "Comedy",
+    "Horror"
+   ],
+   "id": "little-shop-of-horrors",
+   "kind": "movie",
+   "license": {
+    "note": "Public domain in the United States (marked public domain / PD license at the Internet Archive).",
+    "rights": "public-domain",
+    "source": "Internet Archive",
+    "sourceUrl": "https://archive.org/details/TheLittleShopOfHorrors1960_765"
+   },
+   "posterUrl": "https://archive.org/services/img/TheLittleShopOfHorrors1960_765",
+   "stream": {
+    "type": "mp4",
+    "url": "https://archive.org/download/TheLittleShopOfHorrors1960_765/TheLittleShopOfHorrors1960.mp4"
+   },
+   "title": "The Little Shop of Horrors",
+   "verified": {
+    "checked": true,
+    "httpStatus": 206,
+    "lastCheckedAt": "2026-12-06T03:42:41Z"
+   },
+   "year": 1960
+  },
+  {
+   "categoryId": "movies",
+   "description": "The infamous 1930s exploitation film warning that marijuana turns clean-cut teens to madness \u2014 now a beloved camp classic.",
+   "durationMinutes": 68,
+   "genres": [
+    "Drama"
+   ],
+   "id": "reefer-madness",
+   "kind": "movie",
+   "license": {
+    "note": "Public domain in the United States (marked public domain / PD license at the Internet Archive).",
+    "rights": "public-domain",
+    "source": "Internet Archive",
+    "sourceUrl": "https://archive.org/details/reefer_madness_ipod"
+   },
+   "posterUrl": "https://archive.org/services/img/reefer_madness_ipod",
+   "stream": {
+    "type": "mp4",
+    "url": "https://archive.org/download/reefer_madness_ipod/reefer_madness1938_512kb.mp4"
+   },
+   "title": "Reefer Madness",
+   "verified": {
+    "checked": true,
+    "httpStatus": 206,
+    "lastCheckedAt": "2026-12-06T03:42:41Z"
+   },
+   "year": 1936
+  },
+  {
+   "categoryId": "movies",
+   "description": "George A. Romero's landmark: strangers barricade themselves in a farmhouse as the dead rise and walk the earth.",
+   "durationMinutes": 97,
+   "genres": [
+    "Horror"
+   ],
+   "id": "night-of-the-living-dead",
+   "kind": "movie",
+   "license": {
+    "note": "Public domain in the United States (marked public domain / PD license at the Internet Archive).",
+    "rights": "public-domain",
+    "source": "Internet Archive",
+    "sourceUrl": "https://archive.org/details/night-of-the-living-dead_1968"
+   },
+   "posterUrl": "https://archive.org/services/img/night-of-the-living-dead_1968",
+   "stream": {
+    "type": "mp4",
+    "url": "https://archive.org/download/night-of-the-living-dead_1968/Night%20of%20the%20Living%20Dead%20-%20%281968%29.mp4"
+   },
+   "title": "Night of the Living Dead",
+   "verified": {
+    "checked": true,
+    "httpStatus": 206,
+    "lastCheckedAt": "2026-12-06T03:42:41Z"
+   },
+   "year": 1968
+  },
+  {
+   "categoryId": "movies",
+   "description": "Vincent Price is the lone survivor of a plague that turned humanity into vampires, in the first adaptation of I Am Legend.",
+   "durationMinutes": 87,
+   "genres": [
+    "Horror",
+    "Sci-Fi"
+   ],
+   "id": "the-last-man-on-earth",
+   "kind": "movie",
+   "license": {
+    "note": "Public domain in the United States (marked public domain / PD license at the Internet Archive).",
+    "rights": "public-domain",
+    "source": "Internet Archive",
+    "sourceUrl": "https://archive.org/details/the-last-man-on-earth-1964_202312"
+   },
+   "posterUrl": "https://archive.org/services/img/the-last-man-on-earth-1964_202312",
+   "stream": {
+    "type": "mp4",
+    "url": "https://archive.org/download/the-last-man-on-earth-1964_202312/The%20Last%20Man%20on%20Earth%20%281964%29.mp4"
+   },
+   "title": "The Last Man on Earth",
+   "verified": {
+    "checked": true,
+    "httpStatus": 206,
+    "lastCheckedAt": "2026-12-06T03:42:41Z"
+   },
+   "year": 1964
+  },
+  {
+   "categoryId": "movies",
+   "description": "Ed Wood's legendary low-budget sci-fi: aliens resurrect the dead to stop humanity from building a doomsday weapon.",
+   "durationMinutes": 78,
+   "genres": [
+    "Sci-Fi",
+    "Horror"
+   ],
+   "id": "plan-9-from-outer-space",
+   "kind": "movie",
+   "license": {
+    "note": "Public domain in the United States; the copyright was never renewed.",
+    "rights": "public-domain",
+    "source": "Internet Archive",
+    "sourceUrl": "https://archive.org/details/plan-9-from-outer-space-1959"
+   },
+   "posterUrl": "https://archive.org/services/img/plan-9-from-outer-space-1959",
+   "stream": {
+    "type": "mp4",
+    "url": "https://archive.org/download/plan-9-from-outer-space-1959/Plan%209%20From%20Outer%20Space%20%281959%29.mp4"
+   },
+   "title": "Plan 9 from Outer Space",
+   "verified": {
+    "checked": true,
+    "httpStatus": 206,
+    "lastCheckedAt": "2026-12-06T03:42:41Z"
+   },
+   "year": 1959
+  },
+  {
+   "categoryId": "movies",
+   "description": "A penniless pianist hitchhiking to California picks up the wrong ride in Edgar G. Ulmer's lean, mean film noir.",
+   "durationMinutes": 68,
+   "genres": [
+    "Film Noir",
+    "Crime"
+   ],
+   "id": "detour",
+   "kind": "movie",
+   "license": {
+    "note": "Public domain in the United States (marked public domain / PD license at the Internet Archive).",
+    "rights": "public-domain",
+    "source": "Internet Archive",
+    "sourceUrl": "https://archive.org/details/Detour"
+   },
+   "posterUrl": "https://archive.org/services/img/Detour",
+   "stream": {
+    "type": "mp4",
+    "url": "https://archive.org/download/Detour/Detour_512kb.mp4"
+   },
+   "title": "Detour",
+   "verified": {
+    "checked": true,
+    "httpStatus": 206,
+    "lastCheckedAt": "2026-12-06T03:42:41Z"
+   },
+   "year": 1945
+  },
+  {
+   "categoryId": "movies",
+   "description": "A man walks into a police station to report his own murder \u2014 he has been poisoned and has days to find his killer.",
+   "durationMinutes": 84,
+   "genres": [
+    "Film Noir",
+    "Thriller"
+   ],
+   "id": "doa",
+   "kind": "movie",
+   "license": {
+    "note": "Public domain in the United States (marked public domain / PD license at the Internet Archive).",
+    "rights": "public-domain",
+    "source": "Internet Archive",
+    "sourceUrl": "https://archive.org/details/D.o.a.VideoQualityUpgrade"
+   },
+   "posterUrl": "https://archive.org/services/img/D.o.a.VideoQualityUpgrade",
+   "stream": {
+    "type": "mp4",
+    "url": "https://archive.org/download/D.o.a.VideoQualityUpgrade/D.o.a.VideoQualityUpgrade.mp4"
+   },
+   "title": "D.O.A.",
+   "verified": {
+    "checked": true,
+    "httpStatus": 206,
+    "lastCheckedAt": "2026-12-06T03:42:41Z"
+   },
+   "year": 1950
+  },
+  {
+   "categoryId": "movies",
+   "description": "Orson Welles directs and stars: a war-crimes investigator hunts a Nazi fugitive hiding as a small-town schoolteacher.",
+   "durationMinutes": 91,
+   "genres": [
+    "Film Noir",
+    "Thriller"
+   ],
+   "id": "the-stranger",
+   "kind": "movie",
+   "license": {
+    "note": "Public domain in the United States (marked public domain / PD license at the Internet Archive).",
+    "rights": "public-domain",
+    "source": "Internet Archive",
+    "sourceUrl": "https://archive.org/details/the_stranger_film"
+   },
+   "posterUrl": "https://archive.org/services/img/the_stranger_film",
+   "stream": {
+    "type": "mp4",
+    "url": "https://archive.org/download/the_stranger_film/the_stranger_512kb.mp4"
+   },
+   "title": "The Stranger",
+   "verified": {
+    "checked": true,
+    "httpStatus": 206,
+    "lastCheckedAt": "2026-12-06T03:42:41Z"
+   },
+   "year": 1946
+  },
+  {
+   "categoryId": "movies",
+   "description": "Fritz Lang's noir: a meek bank clerk falls for a young woman who mistakes him for a wealthy painter.",
+   "durationMinutes": 101,
+   "genres": [
+    "Film Noir",
+    "Drama"
+   ],
+   "id": "scarlet-street",
+   "kind": "movie",
+   "license": {
+    "note": "Public domain in the United States (marked public domain / PD license at the Internet Archive).",
+    "rights": "public-domain",
+    "source": "Internet Archive",
+    "sourceUrl": "https://archive.org/details/ScarletStreet"
+   },
+   "posterUrl": "https://archive.org/services/img/ScarletStreet",
+   "stream": {
+    "type": "mp4",
+    "url": "https://archive.org/download/ScarletStreet/Scarlet_Street_512kb.mp4"
+   },
+   "title": "Scarlet Street",
+   "verified": {
+    "checked": true,
+    "httpStatus": 206,
+    "lastCheckedAt": "2026-12-06T03:42:41Z"
+   },
+   "year": 1945
+  },
+  {
+   "categoryId": "movies",
+   "description": "Frank Capra's drama: a reporter invents a suicidal 'John Doe', then must find a real man to play the part.",
+   "durationMinutes": 123,
+   "genres": [
+    "Drama",
+    "Comedy"
+   ],
+   "id": "meet-john-doe",
+   "kind": "movie",
+   "license": {
+    "note": "Public domain in the United States (marked public domain / PD license at the Internet Archive).",
+    "rights": "public-domain",
+    "source": "Internet Archive",
+    "sourceUrl": "https://archive.org/details/meet_john_doe"
+   },
+   "posterUrl": "https://archive.org/services/img/meet_john_doe",
+   "stream": {
+    "type": "mp4",
+    "url": "https://archive.org/download/meet_john_doe/meet_john_doe_512kb.mp4"
+   },
+   "title": "Meet John Doe",
+   "verified": {
+    "checked": true,
+    "httpStatus": 206,
+    "lastCheckedAt": "2026-12-06T03:42:41Z"
+   },
+   "year": 1941
+  },
+  {
+   "categoryId": "movies",
+   "description": "The original 1937 version: a young actress rises in Hollywood while the star who helped her falls.",
+   "durationMinutes": 112,
+   "genres": [
+    "Drama",
+    "Romance"
+   ],
+   "id": "a-star-is-born-1937",
+   "kind": "movie",
+   "license": {
+    "note": "Public domain in the United States (marked public domain / PD license at the Internet Archive).",
+    "rights": "public-domain",
+    "source": "Internet Archive",
+    "sourceUrl": "https://archive.org/details/a-star-is-born-1937"
+   },
+   "posterUrl": "https://archive.org/services/img/a-star-is-born-1937",
+   "stream": {
+    "type": "mp4",
+    "url": "https://archive.org/download/a-star-is-born-1937/A%20Star%20is%20Born%20%281937%29.mp4"
+   },
+   "title": "A Star Is Born",
+   "verified": {
+    "checked": true,
+    "httpStatus": 206,
+    "lastCheckedAt": "2026-12-06T03:42:41Z"
+   },
+   "year": 1937
+  },
+  {
+   "categoryId": "movies",
+   "description": "John Wayne stars as a cattle baron whose estranged wife returns to town, in this rowdy western comedy.",
+   "durationMinutes": 127,
+   "genres": [
+    "Western",
+    "Comedy"
+   ],
+   "id": "mclintock",
+   "kind": "movie",
+   "license": {
+    "note": "Public domain in the United States (marked public domain / PD license at the Internet Archive).",
+    "rights": "public-domain",
+    "source": "Internet Archive",
+    "sourceUrl": "https://archive.org/details/mclintok_widescreen"
+   },
+   "posterUrl": "https://archive.org/services/img/mclintok_widescreen",
+   "stream": {
+    "type": "mp4",
+    "url": "https://archive.org/download/mclintok_widescreen/McLintock_512kb.mp4"
+   },
+   "title": "McLintock!",
+   "verified": {
+    "checked": true,
+    "httpStatus": 206,
+    "lastCheckedAt": "2026-12-06T03:42:41Z"
+   },
+   "year": 1963
+  },
+  {
+   "categoryId": "movies",
+   "description": "Roger Corman's beatnik horror-comedy: a busboy becomes a celebrated sculptor \u2014 his medium is murder.",
+   "durationMinutes": 65,
+   "genres": [
+    "Horror",
+    "Comedy"
+   ],
+   "id": "a-bucket-of-blood",
+   "kind": "movie",
+   "license": {
+    "note": "Public domain in the United States (marked public domain / PD license at the Internet Archive).",
+    "rights": "public-domain",
+    "source": "Internet Archive",
+    "sourceUrl": "https://archive.org/details/a-bucket-of-blood-1959_20250321"
+   },
+   "posterUrl": "https://archive.org/services/img/a-bucket-of-blood-1959_20250321",
+   "stream": {
+    "type": "mp4",
+    "url": "https://archive.org/download/a-bucket-of-blood-1959_20250321/A%20Bucket%20of%20Blood%20%281959%29.mp4"
+   },
+   "title": "A Bucket of Blood",
+   "verified": {
+    "checked": true,
+    "httpStatus": 206,
+    "lastCheckedAt": "2026-12-06T03:42:41Z"
+   },
+   "year": 1959
+  },
+  {
+   "categoryId": "movies",
+   "description": "Martians kidnap Santa Claus to bring joy to their own children, in this beloved holiday camp classic.",
+   "durationMinutes": 81,
+   "genres": [
+    "Family",
+    "Sci-Fi"
+   ],
+   "id": "santa-claus-conquers-the-martians",
+   "kind": "movie",
+   "license": {
+    "note": "Public domain in the United States (marked public domain / PD license at the Internet Archive).",
+    "rights": "public-domain",
+    "source": "Internet Archive",
+    "sourceUrl": "https://archive.org/details/santa-claus-conquers-the-martians-1964_202504"
+   },
+   "posterUrl": "https://archive.org/services/img/santa-claus-conquers-the-martians-1964_202504",
+   "stream": {
+    "type": "mp4",
+    "url": "https://archive.org/download/santa-claus-conquers-the-martians-1964_202504/Santa%20Claus%20Conquers%20the%20Martians%20%281964%29.mp4"
+   },
+   "title": "Santa Claus Conquers the Martians",
+   "verified": {
+    "checked": true,
+    "httpStatus": 206,
+    "lastCheckedAt": "2026-12-06T03:42:41Z"
+   },
+   "year": 1964
+  },
+  {
+   "categoryId": "movies",
+   "description": "The landmark German expressionist silent film: a hypnotist and his sleepwalking assistant bring terror to a small town.",
+   "durationMinutes": 51,
+   "genres": [
+    "Horror",
+    "Silent"
+   ],
+   "id": "cabinet-of-dr-caligari",
+   "kind": "movie",
+   "license": {
+    "note": "Public domain in the United States (marked public domain / PD license at the Internet Archive).",
+    "rights": "public-domain",
+    "source": "Internet Archive",
+    "sourceUrl": "https://archive.org/details/DasKabinettdesDoktorCaligariTheCabinetofDrCaligari"
+   },
+   "posterUrl": "https://archive.org/services/img/DasKabinettdesDoktorCaligariTheCabinetofDrCaligari",
+   "stream": {
+    "type": "mp4",
+    "url": "https://archive.org/download/DasKabinettdesDoktorCaligariTheCabinetofDrCaligari/The_Cabinet_of_Dr._Caligari_512kb.mp4"
+   },
+   "title": "The Cabinet of Dr. Caligari",
+   "verified": {
+    "checked": true,
+    "httpStatus": 206,
+    "lastCheckedAt": "2026-12-06T03:42:41Z"
+   },
+   "year": 1920
+  },
+  {
+   "categoryId": "movies",
+   "description": "Sergei Eisenstein's revolutionary silent epic of the 1905 mutiny aboard the battleship Potemkin, famous for the Odessa Steps sequence.",
+   "durationMinutes": 73,
+   "genres": [
+    "Drama",
+    "Silent"
+   ],
+   "id": "battleship-potemkin",
+   "kind": "movie",
+   "license": {
+    "note": "Public domain in the United States (marked public domain / PD license at the Internet Archive).",
+    "rights": "public-domain",
+    "source": "Internet Archive",
+    "sourceUrl": "https://archive.org/details/BattleshipPotemkin_644"
+   },
+   "posterUrl": "https://archive.org/services/img/BattleshipPotemkin_644",
+   "stream": {
+    "type": "mp4",
+    "url": "https://archive.org/download/BattleshipPotemkin_644/TheBattleshipPotemkinsergeiM.Eisenstein1925.mp4"
+   },
+   "title": "Battleship Potemkin",
+   "verified": {
+    "checked": true,
+    "httpStatus": 206,
+    "lastCheckedAt": "2026-12-06T03:42:41Z"
+   },
+   "year": 1925
+  },
+  {
+   "categoryId": "movies",
+   "description": "Buster Keaton's masterpiece: a Civil War engineer chases the Union spies who stole his beloved locomotive.",
+   "durationMinutes": 107,
+   "genres": [
+    "Comedy",
+    "Silent"
+   ],
+   "id": "the-general",
+   "kind": "movie",
+   "license": {
+    "note": "Public domain in the United States (marked public domain / PD license at the Internet Archive).",
+    "rights": "public-domain",
+    "source": "Internet Archive",
+    "sourceUrl": "https://archive.org/details/the-general-1926_202505"
+   },
+   "posterUrl": "https://archive.org/services/img/the-general-1926_202505",
+   "stream": {
+    "type": "mp4",
+    "url": "https://archive.org/download/the-general-1926_202505/The%20General%20%281926%29.mp4"
+   },
+   "title": "The General",
+   "verified": {
+    "checked": true,
+    "httpStatus": 206,
+    "lastCheckedAt": "2026-12-06T03:42:41Z"
+   },
+   "year": 1926
+  },
+  {
+   "categoryId": "movies",
+   "description": "Buster Keaton plays a projectionist who dreams himself into the detective film he is showing.",
+   "durationMinutes": 45,
+   "genres": [
+    "Comedy",
+    "Silent"
+   ],
+   "id": "sherlock-jr",
+   "kind": "movie",
+   "license": {
+    "note": "Public domain in the United States (marked public domain / PD license at the Internet Archive).",
+    "rights": "public-domain",
+    "source": "Internet Archive",
+    "sourceUrl": "https://archive.org/details/sherlock-jr_202506"
+   },
+   "posterUrl": "https://archive.org/services/img/sherlock-jr_202506",
+   "stream": {
+    "type": "mp4",
+    "url": "https://archive.org/download/sherlock-jr_202506/Sherlock%20Jr.mp4"
+   },
+   "title": "Sherlock Jr.",
+   "verified": {
+    "checked": true,
+    "httpStatus": 206,
+    "lastCheckedAt": "2026-12-06T03:42:41Z"
+   },
+   "year": 1924
+  },
+  {
+   "categoryId": "movies",
+   "description": "Harold Lloyd's classic, with its famous clock-tower climb high above the city streets.",
+   "durationMinutes": 74,
+   "genres": [
+    "Comedy",
+    "Silent"
+   ],
+   "id": "safety-last",
+   "kind": "movie",
+   "license": {
+    "note": "Public domain in the United States (marked public domain / PD license at the Internet Archive).",
+    "rights": "public-domain",
+    "source": "Internet Archive",
+    "sourceUrl": "https://archive.org/details/safety-last-final_202506"
+   },
+   "posterUrl": "https://archive.org/services/img/safety-last-final_202506",
+   "stream": {
+    "type": "mp4",
+    "url": "https://archive.org/download/safety-last-final_202506/Safety%20Last%21%20Final.mp4"
+   },
+   "title": "Safety Last!",
+   "verified": {
+    "checked": true,
+    "httpStatus": 206,
+    "lastCheckedAt": "2026-12-06T03:42:41Z"
+   },
+   "year": 1923
+  },
+  {
+   "categoryId": "movies",
+   "description": "F. W. Murnau's unauthorized Dracula adaptation \u2014 Max Schreck's Count Orlok remains horror's most haunting vampire.",
+   "durationMinutes": 79,
+   "genres": [
+    "Horror",
+    "Silent"
+   ],
+   "id": "nosferatu",
+   "kind": "movie",
+   "license": {
+    "note": "Public domain in the United States (marked public domain / PD license at the Internet Archive).",
+    "rights": "public-domain",
+    "source": "Internet Archive",
+    "sourceUrl": "https://archive.org/details/nosferatu-1922_202504"
+   },
+   "posterUrl": "https://archive.org/services/img/nosferatu-1922_202504",
+   "stream": {
+    "type": "mp4",
+    "url": "https://archive.org/download/nosferatu-1922_202504/Nosferatu%20%281922%29.mp4"
+   },
+   "title": "Nosferatu",
+   "verified": {
+    "checked": true,
+    "httpStatus": 206,
+    "lastCheckedAt": "2026-12-06T03:42:41Z"
+   },
+   "year": 1922
+  },
+  {
+   "categoryId": "movies",
+   "description": "A lonely young woman crosses the mountains searching for the baby dragon she once rescued, in the Blender Institute's open movie.",
+   "durationMinutes": 15,
+   "featured": true,
+   "genres": [
+    "Animation",
+    "Fantasy",
+    "Drama"
+   ],
+   "id": "sintel",
+   "kind": "movie",
+   "license": {
+    "note": "Blender Institute open movie, released under Creative Commons Attribution 3.0.",
+    "rights": "cc-by",
+    "source": "Internet Archive",
+    "sourceUrl": "https://archive.org/details/Sintel"
+   },
+   "posterUrl": "https://archive.org/services/img/Sintel",
+   "stream": {
+    "type": "mp4",
+    "url": "https://archive.org/download/Sintel/sintel-2048-stereo_512kb.mp4"
+   },
+   "title": "Sintel",
+   "verified": {
+    "checked": true,
+    "httpStatus": 206,
+    "lastCheckedAt": "2026-12-06T03:42:41Z"
+   },
+   "year": 2010
+  },
+  {
+   "categoryId": "movies",
+   "description": "A gentle giant of a rabbit finally snaps and takes comic revenge on three bullying rodents, in the Blender Institute's open movie.",
+   "durationMinutes": 10,
+   "genres": [
+    "Animation",
+    "Family",
+    "Comedy"
+   ],
+   "id": "big-buck-bunny",
+   "kind": "movie",
+   "license": {
+    "note": "Blender Institute open movie, released under Creative Commons Attribution 3.0.",
+    "rights": "cc-by",
+    "source": "Internet Archive",
+    "sourceUrl": "https://archive.org/details/BigBuckBunny_124"
+   },
+   "posterUrl": "https://archive.org/services/img/BigBuckBunny_124",
+   "stream": {
+    "type": "mp4",
+    "url": "https://archive.org/download/BigBuckBunny_124/Content/big_buck_bunny_720p_surround.mp4"
+   },
+   "title": "Big Buck Bunny",
+   "verified": {
+    "checked": true,
+    "httpStatus": 206,
+    "lastCheckedAt": "2026-12-06T03:42:41Z"
+   },
+   "year": 2008
+  },
+  {
+   "categoryId": "movies",
+   "description": "Forty years after robots destroyed Amsterdam, a group of scientists re-enacts the past to save the future, in the Blender Institute's open movie.",
+   "durationMinutes": 12,
+   "genres": [
+    "Sci-Fi",
+    "Short"
+   ],
+   "id": "tears-of-steel",
+   "kind": "movie",
+   "license": {
+    "note": "Blender Institute open movie, released under Creative Commons Attribution 3.0.",
+    "rights": "cc-by",
+    "source": "Internet Archive",
+    "sourceUrl": "https://archive.org/details/satplus-tears-of-steel"
+   },
+   "posterUrl": "https://archive.org/services/img/satplus-tears-of-steel",
+   "stream": {
+    "type": "mp4",
+    "url": "https://archive.org/download/satplus-tears-of-steel/tears_of_steel_1080p.mp4"
+   },
+   "title": "Tears of Steel",
+   "verified": {
+    "checked": true,
+    "httpStatus": 206,
+    "lastCheckedAt": "2026-12-06T03:42:41Z"
+   },
+   "year": 2012
+  },
+  {
+   "categoryId": "movies",
+   "description": "Two travellers explore a strange, infinite machine in the world's first open movie, made entirely with free software.",
+   "durationMinutes": 11,
+   "genres": [
+    "Animation",
+    "Sci-Fi",
+    "Short"
+   ],
+   "id": "elephants-dream",
+   "kind": "movie",
+   "license": {
+    "note": "Blender Foundation open movie, released under Creative Commons Attribution 3.0 US.",
+    "rights": "cc-by",
+    "source": "Internet Archive",
+    "sourceUrl": "https://archive.org/details/ElephantsDream"
+   },
+   "posterUrl": "https://archive.org/services/img/ElephantsDream",
+   "stream": {
+    "type": "mp4",
+    "url": "https://archive.org/download/ElephantsDream/ed_1024_512kb.mp4"
+   },
+   "title": "Elephants Dream",
+   "verified": {
+    "checked": true,
+    "httpStatus": 206,
+    "lastCheckedAt": "2026-12-06T03:42:41Z"
+   },
+   "year": 2006
+  },
+  {
+   "categoryId": "movies",
+   "description": "A suicidal sheep is offered a tour of the multiverse by a mysterious salesman, in the Blender Institute's open movie pilot.",
+   "durationMinutes": 12,
+   "genres": [
+    "Animation",
+    "Fantasy",
+    "Short"
+   ],
+   "id": "cosmos-laundromat",
+   "kind": "movie",
+   "license": {
+    "note": "Blender Institute open movie, released under Creative Commons Attribution 4.0.",
+    "rights": "cc-by",
+    "source": "Internet Archive",
+    "sourceUrl": "https://archive.org/details/CosmosLaundromatFirstCycle"
+   },
+   "posterUrl": "https://archive.org/services/img/CosmosLaundromatFirstCycle",
+   "stream": {
+    "type": "mp4",
+    "url": "https://archive.org/download/CosmosLaundromatFirstCycle/Cosmos%20Laundromat%20-%20First%20Cycle%20%281080p%29.mp4"
+   },
+   "title": "Cosmos Laundromat: First Cycle",
+   "verified": {
+    "checked": true,
+    "httpStatus": 206,
+    "lastCheckedAt": "2026-12-06T03:42:41Z"
+   },
+   "year": 2015
+  },
+  {
+   "categoryId": "movies",
+   "description": "A shepherd girl and her dog face ancient spirits to bring spring back to the valley, in the Blender Institute's open movie.",
+   "durationMinutes": 8,
+   "genres": [
+    "Animation",
+    "Fantasy",
+    "Short"
+   ],
+   "id": "spring",
+   "kind": "movie",
+   "license": {
+    "note": "Blender Institute open movie, released under Creative Commons Attribution 4.0.",
+    "rights": "cc-by",
+    "source": "Internet Archive",
+    "sourceUrl": "https://archive.org/details/springopenmovie"
+   },
+   "posterUrl": "https://archive.org/services/img/springopenmovie",
+   "stream": {
+    "type": "mp4",
+    "url": "https://archive.org/download/springopenmovie/springopenmovie.mp4"
+   },
+   "title": "Spring",
+   "verified": {
+    "checked": true,
+    "httpStatus": 206,
+    "lastCheckedAt": "2026-12-06T03:42:41Z"
+   },
+   "year": 2019
+  },
+  {
+   "categoryId": "movies",
+   "description": "Nina Paley's animated retelling of the Ramayana, woven with her own modern heartbreak and the songs of Annette Hanshaw.",
+   "durationMinutes": 82,
+   "genres": [
+    "Animation",
+    "Musical",
+    "Romance"
+   ],
+   "id": "sita-sings-the-blues",
+   "kind": "movie",
+   "license": {
+    "note": "Released by its creator Nina Paley under CC0, a public-domain dedication.",
+    "rights": "public-domain",
+    "source": "Internet Archive",
+    "sourceUrl": "https://archive.org/details/SitaSingsTheBlues_201812"
+   },
+   "posterUrl": "https://archive.org/services/img/SitaSingsTheBlues_201812",
+   "stream": {
+    "type": "mp4",
+    "url": "https://archive.org/download/SitaSingsTheBlues_201812/Sita%20Sings%20the%20Blues.mp4"
+   },
+   "title": "Sita Sings the Blues",
+   "verified": {
+    "checked": true,
+    "httpStatus": 206,
+    "lastCheckedAt": "2026-12-06T03:42:41Z"
+   },
+   "year": 2008
+  },
+  {
+   "categoryId": "shows",
+   "description": "America's favorite TV family: Ozzie, Harriet, David and Ricky Nelson play themselves in the long-running sitcom.",
+   "episodes": [
+    {
+     "durationMinutes": 29,
+     "episode": 1,
+     "id": "ozzie-and-harriet-s01e01",
+     "season": 1,
+     "stream": {
+      "type": "mp4",
+      "url": "https://archive.org/download/Sweater1960/SweaterforRick_512kb.mp4"
+     },
+     "title": "A Sweater for Rick"
+    },
+    {
+     "durationMinutes": 29,
+     "episode": 2,
+     "id": "ozzie-and-harriet-s01e02",
+     "season": 1,
+     "stream": {
+      "type": "mp4",
+      "url": "https://archive.org/download/TheAdventuresOzzieAndHarrietKrisAndTheQueen1965/KrisQueen_512kb.mp4"
+     },
+     "title": "Kris and the Queen"
+    },
+    {
+     "durationMinutes": 29,
+     "episode": 3,
+     "id": "ozzie-and-harriet-s01e03",
+     "season": 1,
+     "stream": {
+      "type": "mp4",
+      "url": "https://archive.org/download/OzzieBox/OzzieBlackBox_512kb.mp4"
+     },
+     "title": "Little Black Box"
+    }
+   ],
+   "genres": [
+    "Comedy",
+    "Family"
+   ],
+   "id": "ozzie-and-harriet",
+   "kind": "series",
+   "license": {
+    "note": "Public domain in the United States (marked public domain / PD license at the Internet Archive).",
+    "rights": "public-domain",
+    "source": "Internet Archive",
+    "sourceUrl": "https://archive.org/details/Sweater1960"
+   },
+   "posterUrl": "https://archive.org/services/img/Sweater1960",
+   "title": "The Adventures of Ozzie and Harriet",
+   "verified": {
+    "checked": true,
+    "httpStatus": 200,
+    "lastCheckedAt": "2026-12-06T03:42:41Z"
+   },
+   "year": 1952
+  },
+  {
+   "categoryId": "shows",
+   "description": "Jack Webb's just-the-facts police drama: Sergeant Joe Friday of the LAPD works the case, taken from actual files.",
+   "episodes": [
+    {
+     "durationMinutes": 26,
+     "episode": 1,
+     "id": "dragnet-s01e01",
+     "season": 1,
+     "stream": {
+      "type": "mp4",
+      "url": "https://archive.org/download/DragnetTheBigMother/Dragnet-theBigMother_512kb.mp4"
+     },
+     "title": "The Big Mother"
+    },
+    {
+     "durationMinutes": 26,
+     "episode": 4,
+     "id": "dragnet-s08e04",
+     "season": 8,
+     "stream": {
+      "type": "mp4",
+      "url": "https://archive.org/download/Dragnet_The_Big_Oskar/S08E04_The_Big_Oskar_512kb.mp4"
+     },
+     "title": "The Big Oskar"
+    },
+    {
+     "durationMinutes": 26,
+     "episode": 3,
+     "id": "dragnet-s01e03",
+     "season": 1,
+     "stream": {
+      "type": "mp4",
+      "url": "https://archive.org/download/DragnetTheBigWill/Dragnet-theBigWill.mp4"
+     },
+     "title": "The Big Will"
+    },
+    {
+     "durationMinutes": 26,
+     "episode": 4,
+     "id": "dragnet-s01e04",
+     "season": 1,
+     "stream": {
+      "type": "mp4",
+      "url": "https://archive.org/download/DragnetTheBigDance/Dragnet-theBigDance.mp4"
+     },
+     "title": "The Big Dance"
+    }
+   ],
+   "genres": [
+    "Crime",
+    "Drama"
+   ],
+   "id": "dragnet",
+   "kind": "series",
+   "license": {
+    "note": "Public domain in the United States (marked public domain / PD license at the Internet Archive).",
+    "rights": "public-domain",
+    "source": "Internet Archive",
+    "sourceUrl": "https://archive.org/details/DragnetTheBigMother"
+   },
+   "posterUrl": "https://archive.org/services/img/DragnetTheBigMother",
+   "title": "Dragnet",
+   "verified": {
+    "checked": true,
+    "httpStatus": 200,
+    "lastCheckedAt": "2026-12-06T03:42:41Z"
+   },
+   "year": 1951
+  },
+  {
+   "categoryId": "shows",
+   "description": "Ronald Howard stars as Holmes in the 1954 television series, with H. Marion Crawford as Dr. Watson.",
+   "episodes": [
+    {
+     "durationMinutes": 27,
+     "episode": 1,
+     "id": "sherlock-holmes-1954-s01e01",
+     "season": 1,
+     "stream": {
+      "type": "mp4",
+      "url": "https://archive.org/download/SherlockHolmes-TheCaseoftheTexasCowgirl/TheCaseoftheTexasCowgirl_512kb.mp4"
+     },
+     "title": "The Case of the Texas Cowgirl"
+    },
+    {
+     "durationMinutes": 27,
+     "episode": 2,
+     "id": "sherlock-holmes-1954-s01e02",
+     "season": 1,
+     "stream": {
+      "type": "mp4",
+      "url": "https://archive.org/download/SherlockHolmes-TheCaseofLadyBeryl/TheCaseofLadyBeryl_512kb.mp4"
+     },
+     "title": "The Case of Lady Beryl"
+    },
+    {
+     "durationMinutes": 27,
+     "episode": 23,
+     "id": "sherlock-holmes-1954-s01e23",
+     "season": 1,
+     "stream": {
+      "type": "mp4",
+      "url": "https://archive.org/download/SherlockHolmesTheChristmasPudding/Sh-23TheChristmasPudding-1955_512kb.mp4"
+     },
+     "title": "The Christmas Pudding"
+    }
+   ],
+   "genres": [
+    "Mystery",
+    "Crime"
+   ],
+   "id": "sherlock-holmes-1954",
+   "kind": "series",
+   "license": {
+    "note": "Public domain in the United States (marked public domain / PD license at the Internet Archive).",
+    "rights": "public-domain",
+    "source": "Internet Archive",
+    "sourceUrl": "https://archive.org/details/SherlockHolmes-TheCaseoftheTexasCowgirl"
+   },
+   "posterUrl": "https://archive.org/services/img/SherlockHolmes-TheCaseoftheTexasCowgirl",
+   "title": "Sherlock Holmes",
+   "verified": {
+    "checked": true,
+    "httpStatus": 200,
+    "lastCheckedAt": "2026-12-06T03:42:41Z"
+   },
+   "year": 1954
+  },
+  {
+   "categoryId": "shows",
+   "description": "The Clampetts strike oil and move from the Ozarks to Beverly Hills, in the classic fish-out-of-water sitcom.",
+   "episodes": [
+    {
+     "durationMinutes": 25,
+     "episode": 2,
+     "id": "beverly-hillbillies-s01e02",
+     "season": 1,
+     "stream": {
+      "type": "mp4",
+      "url": "https://archive.org/download/Beverly_Hillbillies_Ep02_Getting_Settled/BH02_Getting_Settled_512kb.mp4"
+     },
+     "title": "Getting Settled"
+    },
+    {
+     "durationMinutes": 25,
+     "episode": 6,
+     "id": "beverly-hillbillies-s01e06",
+     "season": 1,
+     "stream": {
+      "type": "mp4",
+      "url": "https://archive.org/download/Beverly_Hillbillies_Ep06_Trick_Or_Treat/BH06_Trick_Or_Treat_512kb.mp4"
+     },
+     "title": "Trick or Treat"
+    }
+   ],
+   "genres": [
+    "Comedy"
+   ],
+   "id": "beverly-hillbillies",
+   "kind": "series",
+   "license": {
+    "note": "Public domain in the United States (marked public domain / PD license at the Internet Archive).",
+    "rights": "public-domain",
+    "source": "Internet Archive",
+    "sourceUrl": "https://archive.org/details/Beverly_Hillbillies_Ep02_Getting_Settled"
+   },
+   "posterUrl": "https://archive.org/services/img/Beverly_Hillbillies_Ep02_Getting_Settled",
+   "title": "The Beverly Hillbillies",
+   "verified": {
+    "checked": true,
+    "httpStatus": 200,
+    "lastCheckedAt": "2026-12-06T03:42:41Z"
+   },
+   "year": 1962
+  },
+  {
+   "categoryId": "shows",
+   "description": "Jack Benny \u2014 forever 39 \u2014 headlines his classic variety-comedy program with Rochester, Mary Livingstone and guests.",
+   "episodes": [
+    {
+     "durationMinutes": 29,
+     "episode": 9,
+     "id": "jack-benny-program-s09e09",
+     "season": 9,
+     "stream": {
+      "type": "mp4",
+      "url": "https://archive.org/download/590111TheJackBennyProgramS09e09Autolight/59-01-11%20%20The%20Jack%20Benny%20Program%20%20s09e09%20%20Autolight.mp4"
+     },
+     "title": "Autolight"
+    },
+    {
+     "durationMinutes": 25,
+     "episode": 4,
+     "id": "jack-benny-program-s10e04",
+     "season": 10,
+     "stream": {
+      "type": "mp4",
+      "url": "https://archive.org/download/591115TheJackBennyProgramS10e04Mr.AndMrs.JimmyStewartShow/59-11-15%20%20The%20Jack%20Benny%20Program%20%20s10e04%20%20Mr.%20%20and%20Mrs.%20%20Jimmy%20Stewart%20Show.mp4"
+     },
+     "title": "Mr. and Mrs. Jimmy Stewart Show"
+    },
+    {
+     "durationMinutes": 25,
+     "episode": 4,
+     "id": "jack-benny-program-s11e04",
+     "season": 11,
+     "stream": {
+      "type": "mp4",
+      "url": "https://archive.org/download/601106TheJackBennyProgramS11e04HongKongSuit/60-11-06%20%20The%20Jack%20Benny%20Program%20%20s11e04%20%20Hong%20Kong%20Suit.mp4"
+     },
+     "title": "Hong Kong Suit"
+    }
+   ],
+   "genres": [
+    "Comedy"
+   ],
+   "id": "jack-benny-program",
+   "kind": "series",
+   "license": {
+    "note": "Dedicated to the public domain under CC0 at the Internet Archive.",
+    "rights": "public-domain",
+    "source": "Internet Archive",
+    "sourceUrl": "https://archive.org/details/590111TheJackBennyProgramS09e09Autolight"
+   },
+   "posterUrl": "https://archive.org/services/img/590111TheJackBennyProgramS09e09Autolight",
+   "title": "The Jack Benny Program",
+   "verified": {
+    "checked": true,
+    "httpStatus": 200,
+    "lastCheckedAt": "2026-12-06T03:42:41Z"
+   },
+   "year": 1950
+  },
+  {
+   "categoryId": "shows",
+   "description": "Life at the Shady Rest Hotel in Hooterville, run by Kate Bradley and her three daughters, with Uncle Joe moving slow.",
+   "episodes": [
+    {
+     "durationMinutes": 26,
+     "episode": 1,
+     "id": "petticoat-junction-s01e01",
+     "season": 1,
+     "stream": {
+      "type": "mp4",
+      "url": "https://archive.org/download/PetticoatJunction/Petticoat-Junction-1-7-64_512kb.mp4"
+     },
+     "title": "Episode from January 7, 1964"
+    },
+    {
+     "durationMinutes": 26,
+     "episode": 2,
+     "id": "petticoat-junction-s01e02",
+     "season": 1,
+     "stream": {
+      "type": "mp4",
+      "url": "https://archive.org/download/PetticoatJunction_742/Petticoat_Junction-11-12-63_512kb.mp4"
+     },
+     "title": "Episode from November 12, 1963"
+    },
+    {
+     "durationMinutes": 26,
+     "episode": 3,
+     "id": "petticoat-junction-s01e03",
+     "season": 1,
+     "stream": {
+      "type": "mp4",
+      "url": "https://archive.org/download/PetticoatJunction_374/Petticoat-Junction-10-29-63_512kb.mp4"
+     },
+     "title": "Episode from October 29, 1963"
+    }
+   ],
+   "genres": [
+    "Comedy"
+   ],
+   "id": "petticoat-junction",
+   "kind": "series",
+   "license": {
+    "note": "Public domain in the United States (marked public domain / PD license at the Internet Archive).",
+    "rights": "public-domain",
+    "source": "Internet Archive",
+    "sourceUrl": "https://archive.org/details/PetticoatJunction"
+   },
+   "posterUrl": "https://archive.org/services/img/PetticoatJunction",
+   "title": "Petticoat Junction",
+   "verified": {
+    "checked": true,
+    "httpStatus": 200,
+    "lastCheckedAt": "2026-12-06T03:42:41Z"
+   },
+   "year": 1963
+  },
+  {
+   "categoryId": "shows",
+   "description": "Ben Cartwright and his sons Adam, Hoss and Little Joe defend the Ponderosa ranch in Virginia City, Nevada.",
+   "episodes": [
+    {
+     "durationMinutes": 49,
+     "episode": 22,
+     "id": "bonanza-s01e22",
+     "season": 1,
+     "stream": {
+      "type": "mp4",
+      "url": "https://archive.org/download/Bonanza-BloodOnTheLand/Bonanza_-_Blood_On_The_Land_S01-E22_512kb.mp4"
+     },
+     "title": "Blood on the Land"
+    },
+    {
+     "durationMinutes": 49,
+     "episode": 28,
+     "id": "bonanza-s01e28",
+     "season": 1,
+     "stream": {
+      "type": "mp4",
+      "url": "https://archive.org/download/Bonanza-SanFrancisco/Bonanza_-_San_Francisco_S01-E28_512kb.mp4"
+     },
+     "title": "San Francisco"
+    }
+   ],
+   "genres": [
+    "Western"
+   ],
+   "id": "bonanza",
+   "kind": "series",
+   "license": {
+    "note": "Public domain in the United States: the first two seasons were never properly registered or renewed, as documented in the project's source research.",
+    "rights": "public-domain",
+    "source": "Internet Archive",
+    "sourceUrl": "https://archive.org/details/Bonanza-BloodOnTheLand"
+   },
+   "posterUrl": "https://archive.org/services/img/Bonanza-BloodOnTheLand",
+   "title": "Bonanza",
+   "verified": {
+    "checked": true,
+    "httpStatus": 200,
+    "lastCheckedAt": "2026-12-06T03:42:41Z"
+   },
+   "year": 1959
+  },
+  {
+   "categoryId": "live-tv",
+   "description": "Live news from Al Jazeera English, streamed from the broadcaster's own open live feed.",
+   "genres": [
+    "News"
+   ],
+   "id": "al-jazeera-english",
+   "kind": "channel",
+   "license": {
+    "note": "Al Jazeera English publishes this live stream openly for its own apps and web players; it is streamed directly from Al Jazeera's own streaming domain (getaj.net).",
+    "rights": "free-stream-permitted",
+    "source": "Al Jazeera",
+    "sourceUrl": "https://www.aljazeera.com/live"
+   },
+   "stream": {
+    "type": "hls",
+    "url": "https://live-hls-apps-aje-fa.getaj.net/AJE/index.m3u8"
+   },
+   "title": "Al Jazeera English",
+   "verified": {
+    "checked": true,
+    "httpStatus": 206,
+    "lastCheckedAt": "2026-12-06T03:42:41Z"
+   }
+  }
+ ],
+ "minAppVersionCode": 1,
+ "schemaVersion": 1
+}
