@@ -1,5 +1,5 @@
 {
- "catalogVersion": 1,
+ "catalogVersion": 2,
  "categories": [
   {
    "id": "live-tv",
@@ -20,7 +20,7 @@
    "type": "show"
   }
  ],
- "generatedAt": "2026-12-06T03:42:41Z",
+ "generatedAt": "2026-12-06T06:25:05Z",
  "items": [
   {
    "categoryId": "movies",
@@ -1018,6 +1018,50 @@
       "url": "https://archive.org/download/OzzieBox/OzzieBlackBox_512kb.mp4"
      },
      "title": "Little Black Box"
+    },
+    {
+     "durationMinutes": 23,
+     "episode": 13,
+     "id": "ozzie-and-harriet-s01e13",
+     "season": 1,
+     "stream": {
+      "type": "mp4",
+      "url": "https://archive.org/download/Ozzie-Harriet--Late_Christmas_Gift/Ozzie_01-13_Late_Christmas_Gift.mp4"
+     },
+     "title": "Late Christmas Gift"
+    },
+    {
+     "durationMinutes": 21,
+     "episode": 5,
+     "id": "ozzie-and-harriet-s05e05",
+     "season": 5,
+     "stream": {
+      "type": "mp4",
+      "url": "https://archive.org/download/Ozzie-Harriet_Banjo-Player/05-05_The_Banjo_Player.mp4"
+     },
+     "title": "The Banjo Player"
+    },
+    {
+     "durationMinutes": 22,
+     "episode": 8,
+     "id": "ozzie-and-harriet-s09e08",
+     "season": 9,
+     "stream": {
+      "type": "mp4",
+      "url": "https://archive.org/download/Ozzie-Harriet--Friend_in_Need/09-08_Friend_in_Need.mp4"
+     },
+     "title": "A Friend in Need"
+    },
+    {
+     "durationMinutes": 22,
+     "episode": 14,
+     "id": "ozzie-and-harriet-s13e14",
+     "season": 13,
+     "stream": {
+      "type": "mp4",
+      "url": "https://archive.org/download/OzzieHarriet--Chess_Set/OzzieHarriet1314_Chess_Set.mp4"
+     },
+     "title": "The Chess Set"
     }
    ],
    "genres": [
@@ -1058,17 +1102,6 @@
     },
     {
      "durationMinutes": 26,
-     "episode": 4,
-     "id": "dragnet-s08e04",
-     "season": 8,
-     "stream": {
-      "type": "mp4",
-      "url": "https://archive.org/download/Dragnet_The_Big_Oskar/S08E04_The_Big_Oskar_512kb.mp4"
-     },
-     "title": "The Big Oskar"
-    },
-    {
-     "durationMinutes": 26,
      "episode": 3,
      "id": "dragnet-s01e03",
      "season": 1,
@@ -1088,6 +1121,72 @@
       "url": "https://archive.org/download/DragnetTheBigDance/Dragnet-theBigDance.mp4"
      },
      "title": "The Big Dance"
+    },
+    {
+     "durationMinutes": 26,
+     "episode": 11,
+     "id": "dragnet-s01e11",
+     "season": 1,
+     "stream": {
+      "type": "mp4",
+      "url": "https://archive.org/download/TheBigSeptemberMan/drag_ep011_05_08_52_The_Big_September_Man_512kb.mp4"
+     },
+     "title": "The Big September Man"
+    },
+    {
+     "durationMinutes": 26,
+     "episode": 13,
+     "id": "dragnet-s01e13",
+     "season": 1,
+     "stream": {
+      "type": "mp4",
+      "url": "https://archive.org/download/Dragnet_The_Big_Casing/S01E13_The_Big_Casing_512kb.mp4"
+     },
+     "title": "The Big Casing"
+    },
+    {
+     "durationMinutes": 26,
+     "episode": 7,
+     "id": "dragnet-s02e07",
+     "season": 2,
+     "stream": {
+      "type": "mp4",
+      "url": "https://archive.org/download/Dragnet_A_Gun_For_Christmas/S02E07_A_Gun_For_Christmas_512kb.mp4"
+     },
+     "title": "A Gun for Christmas"
+    },
+    {
+     "durationMinutes": 25,
+     "episode": 26,
+     "id": "dragnet-s02e26",
+     "season": 2,
+     "stream": {
+      "type": "mp4",
+      "url": "https://archive.org/download/Dragnet_-_2x26_The_Big_Frank/Dragnet_-_2x26_The_Big_Frank_512kb.mp4"
+     },
+     "title": "The Big Frank"
+    },
+    {
+     "durationMinutes": 26,
+     "episode": 31,
+     "id": "dragnet-s03e31",
+     "season": 3,
+     "stream": {
+      "type": "mp4",
+      "url": "https://archive.org/download/Dragnet_The_Big_Girl/S03E31_The_Big_Girl_512kb.mp4"
+     },
+     "title": "The Big Girl"
+    },
+    {
+     "durationMinutes": 26,
+     "episode": 4,
+     "id": "dragnet-s08e04",
+     "season": 8,
+     "stream": {
+      "type": "mp4",
+      "url": "https://archive.org/download/Dragnet_The_Big_Oskar/S08E04_The_Big_Oskar_512kb.mp4"
+     },
+     "title": "The Big Oskar"
     }
    ],
    "genres": [
@@ -1128,6 +1227,17 @@
     },
     {
      "durationMinutes": 27,
+     "episode": 1,
+     "id": "sherlock-holmes-1954-s01e01-cunningham-heritage",
+     "season": 1,
+     "stream": {
+      "type": "mp4",
+      "url": "https://archive.org/download/SherlockHolmes-TheCaseoftheCunninghamHeritage/TheCaseoftheCunninghamHeritage_512kb.mp4"
+     },
+     "title": "The Case of the Cunningham Heritage"
+    },
+    {
+     "durationMinutes": 27,
      "episode": 2,
      "id": "sherlock-holmes-1954-s01e02",
      "season": 1,
@@ -1136,6 +1246,50 @@
       "url": "https://archive.org/download/SherlockHolmes-TheCaseofLadyBeryl/TheCaseofLadyBeryl_512kb.mp4"
      },
      "title": "The Case of Lady Beryl"
+    },
+    {
+     "durationMinutes": 27,
+     "episode": 6,
+     "id": "sherlock-holmes-1954-s01e06",
+     "season": 1,
+     "stream": {
+      "type": "mp4",
+      "url": "https://archive.org/download/SherlockHolmes-TheCaseofthePennsylvaniaGun/TheCaseofthePennsylvaniaGun_512kb.mp4"
+     },
+     "title": "The Case of the Pennsylvania Gun"
+    },
+    {
+     "durationMinutes": 27,
+     "episode": 9,
+     "id": "sherlock-holmes-1954-s01e09",
+     "season": 1,
+     "stream": {
+      "type": "mp4",
+      "url": "https://archive.org/download/SherlockHolmes-TheCaseoftheBelligerentGhost/TheCaseoftheBelligerentGhost_512kb.mp4"
+     },
+     "title": "The Case of the Belligerent Ghost"
+    },
+    {
+     "durationMinutes": 26,
+     "episode": 12,
+     "id": "sherlock-holmes-1954-s01e12",
+     "season": 1,
+     "stream": {
+      "type": "mp4",
+      "url": "https://archive.org/download/SherlockHolmes-TheCaseoftheShyBallerina/TheCaseoftheShyBallerina_512kb.mp4"
+     },
+     "title": "The Case of the Shy Ballerina"
+    },
+    {
+     "durationMinutes": 27,
+     "episode": 21,
+     "id": "sherlock-holmes-1954-s01e21",
+     "season": 1,
+     "stream": {
+      "type": "mp4",
+      "url": "https://archive.org/download/Sherlock_Holmes_TCOT_Laughing_Mummy/TheCaseOfTheLaughingMummy_512kb.mp4"
+     },
+     "title": "The Case of the Laughing Mummy"
     },
     {
      "durationMinutes": 27,
@@ -1176,6 +1330,17 @@
    "episodes": [
     {
      "durationMinutes": 25,
+     "episode": 1,
+     "id": "beverly-hillbillies-s01e01",
+     "season": 1,
+     "stream": {
+      "type": "mp4",
+      "url": "https://archive.org/download/Beverly_Hillbillies_Ep01_The_Clampetts_Strike_Oil/BH01_The_Clampetts_Strike_Oil_512kb.mp4"
+     },
+     "title": "The Clampetts Strike Oil"
+    },
+    {
+     "durationMinutes": 25,
      "episode": 2,
      "id": "beverly-hillbillies-s01e02",
      "season": 1,
@@ -1187,6 +1352,17 @@
     },
     {
      "durationMinutes": 25,
+     "episode": 5,
+     "id": "beverly-hillbillies-s01e05",
+     "season": 1,
+     "stream": {
+      "type": "mp4",
+      "url": "https://archive.org/download/Beverly_Hillbillies_Ep05_Jed_Buys_Stock/BH05_Jed_Buys_Stock_512kb.mp4"
+     },
+     "title": "Jed Buys Stock"
+    },
+    {
+     "durationMinutes": 25,
      "episode": 6,
      "id": "beverly-hillbillies-s01e06",
      "season": 1,
@@ -1195,6 +1371,50 @@
       "url": "https://archive.org/download/Beverly_Hillbillies_Ep06_Trick_Or_Treat/BH06_Trick_Or_Treat_512kb.mp4"
      },
      "title": "Trick or Treat"
+    },
+    {
+     "durationMinutes": 25,
+     "episode": 13,
+     "id": "beverly-hillbillies-s01e13",
+     "season": 1,
+     "stream": {
+      "type": "mp4",
+      "url": "https://archive.org/download/Beverly_Hillbillies_Ep13_Home_For_Christmas/BH13_Home_For_Christmas_512kb.mp4"
+     },
+     "title": "Home for Christmas"
+    },
+    {
+     "durationMinutes": 25,
+     "episode": 19,
+     "id": "beverly-hillbillies-s01e19",
+     "season": 1,
+     "stream": {
+      "type": "mp4",
+      "url": "https://archive.org/download/Beverly_Hillbillies_Ep19_Ellys_Animals/BH19_Ellys_Animals_512kb.mp4"
+     },
+     "title": "Elly's Animals"
+    },
+    {
+     "durationMinutes": 25,
+     "episode": 28,
+     "id": "beverly-hillbillies-s01e28",
+     "season": 1,
+     "stream": {
+      "type": "mp4",
+      "url": "https://archive.org/download/Beverly_Hillbillies_Ep28_Jed_Pays_His_Income_Tax/BH28_Jed_Pays_His_Income_Tax_512kb.mp4"
+     },
+     "title": "Jed Pays His Income Tax"
+    },
+    {
+     "durationMinutes": 25,
+     "episode": 11,
+     "id": "beverly-hillbillies-s02e11",
+     "season": 2,
+     "stream": {
+      "type": "mp4",
+      "url": "https://archive.org/download/Beverly_Hillbillies_Ep47_The_Garden_Party/Beverly_Hillbillies_Ep47_The_Garden_Party_512kb.mp4"
+     },
+     "title": "The Garden Party"
     }
    ],
    "genres": [
@@ -1223,6 +1443,28 @@
    "episodes": [
     {
      "durationMinutes": 29,
+     "episode": 3,
+     "id": "jack-benny-program-s03e03",
+     "season": 3,
+     "stream": {
+      "type": "mp4",
+      "url": "https://archive.org/download/521130TheJackBennyProgramS03e03JackGetsRobbed/52-11-30%20%20The%20Jack%20Benny%20Program%20%20s03e03%20%20Jack%20Gets%20Robbed.mp4"
+     },
+     "title": "Jack Gets Robbed"
+    },
+    {
+     "durationMinutes": 30,
+     "episode": 1,
+     "id": "jack-benny-program-s06e01",
+     "season": 6,
+     "stream": {
+      "type": "mp4",
+      "url": "https://archive.org/download/550925TheJackBennyProgramS06e01JackGoesToDennisHouse/55-09-25%20%20The%20Jack%20Benny%20Program%20%20s06e01%20%20Jack%20Goes%20To%20Dennis%27%20House.mp4"
+     },
+     "title": "Jack Goes to Dennis' House"
+    },
+    {
+     "durationMinutes": 29,
      "episode": 9,
      "id": "jack-benny-program-s09e09",
      "season": 9,
@@ -1244,6 +1486,17 @@
      "title": "Mr. and Mrs. Jimmy Stewart Show"
     },
     {
+     "durationMinutes": 24,
+     "episode": 8,
+     "id": "jack-benny-program-s10e08",
+     "season": 10,
+     "stream": {
+      "type": "mp4",
+      "url": "https://archive.org/download/600110TheJackBennyProgramS10e08BenBlueShow/60-01-10%20%20The%20Jack%20Benny%20Program%20%20s10e08%20%20Ben%20Blue%20Show.mp4"
+     },
+     "title": "Ben Blue Show"
+    },
+    {
      "durationMinutes": 25,
      "episode": 4,
      "id": "jack-benny-program-s11e04",
@@ -1253,6 +1506,17 @@
       "url": "https://archive.org/download/601106TheJackBennyProgramS11e04HongKongSuit/60-11-06%20%20The%20Jack%20Benny%20Program%20%20s11e04%20%20Hong%20Kong%20Suit.mp4"
      },
      "title": "Hong Kong Suit"
+    },
+    {
+     "durationMinutes": 23,
+     "episode": 25,
+     "id": "jack-benny-program-s12e25",
+     "season": 12,
+     "stream": {
+      "type": "mp4",
+      "url": "https://archive.org/download/620415TheJackBennyProgramS12e25ModernPrisonSketch/62-04-15%20%20The%20Jack%20Benny%20Program%20%20s12e25%20%20Modern%20Prison%20Sketch.mp4"
+     },
+     "title": "Modern Prison Sketch"
     }
    ],
    "genres": [
@@ -1311,6 +1575,17 @@
       "url": "https://archive.org/download/PetticoatJunction_374/Petticoat-Junction-10-29-63_512kb.mp4"
      },
      "title": "Episode from October 29, 1963"
+    },
+    {
+     "durationMinutes": 25,
+     "episode": 4,
+     "id": "petticoat-junction-s01e04",
+     "season": 1,
+     "stream": {
+      "type": "mp4",
+      "url": "https://archive.org/download/PetticoatJunction_678/Petticoat_Junction-2-4-64_512kb.mp4"
+     },
+     "title": "Episode from February 4, 1964"
     }
    ],
    "genres": [
@@ -1338,6 +1613,39 @@
    "description": "Ben Cartwright and his sons Adam, Hoss and Little Joe defend the Ponderosa ranch in Virginia City, Nevada.",
    "episodes": [
     {
+     "durationMinutes": 44,
+     "episode": 2,
+     "id": "bonanza-s01e02",
+     "season": 1,
+     "stream": {
+      "type": "mp4",
+      "url": "https://archive.org/download/Bonanza-DeathOnSunMountain/BonanzaS1e02DeathOnSunMountain.mp4"
+     },
+     "title": "Death on Sun Mountain"
+    },
+    {
+     "durationMinutes": 48,
+     "episode": 19,
+     "id": "bonanza-s01e19",
+     "season": 1,
+     "stream": {
+      "type": "mp4",
+      "url": "https://archive.org/download/Bonanza_pd/Bonanza%20s01e19.mp4"
+     },
+     "title": "The Gunmen"
+    },
+    {
+     "durationMinutes": 48,
+     "episode": 20,
+     "id": "bonanza-s01e20",
+     "season": 1,
+     "stream": {
+      "type": "mp4",
+      "url": "https://archive.org/download/Bonanza_pd/Bonanza%20s01e20.mp4"
+     },
+     "title": "The Fear Merchants"
+    },
+    {
      "durationMinutes": 49,
      "episode": 22,
      "id": "bonanza-s01e22",
@@ -1358,6 +1666,50 @@
       "url": "https://archive.org/download/Bonanza-SanFrancisco/Bonanza_-_San_Francisco_S01-E28_512kb.mp4"
      },
      "title": "San Francisco"
+    },
+    {
+     "durationMinutes": 48,
+     "episode": 30,
+     "id": "bonanza-s01e30",
+     "season": 1,
+     "stream": {
+      "type": "mp4",
+      "url": "https://archive.org/download/Bonanza_pd/Bonanza%20s01e30.mp4"
+     },
+     "title": "Feet of Clay"
+    },
+    {
+     "durationMinutes": 49,
+     "episode": 2,
+     "id": "bonanza-s02e02",
+     "season": 2,
+     "stream": {
+      "type": "mp4",
+      "url": "https://archive.org/download/Bonanza_pd/BonanzaS02e02.mp4"
+     },
+     "title": "The Mission"
+    },
+    {
+     "durationMinutes": 49,
+     "episode": 8,
+     "id": "bonanza-s02e08",
+     "season": 2,
+     "stream": {
+      "type": "mp4",
+      "url": "https://archive.org/download/Bonanza-TheAbductionEp2x08/Bonanza-TheAbductionEp2x08.mp4"
+     },
+     "title": "The Abduction"
+    },
+    {
+     "durationMinutes": 48,
+     "episode": 11,
+     "id": "bonanza-s02e11",
+     "season": 2,
+     "stream": {
+      "type": "mp4",
+      "url": "https://archive.org/download/Bonanza_pd/BonanzaS02e11.mp4"
+     },
+     "title": "The Trail Gang"
     }
    ],
    "genres": [
@@ -1404,6 +1756,521 @@
     "httpStatus": 206,
     "lastCheckedAt": "2026-12-06T03:42:41Z"
    }
+  },
+  {
+   "categoryId": "shows",
+   "description": "A masked former Texas Ranger and his companion Tonto fight outlaws across the Old West. Opens with the famous 1949 origin story, presented as one feature-length episode.",
+   "episodes": [
+    {
+     "durationMinutes": 69,
+     "episode": 1,
+     "id": "lone-ranger-s01e01",
+     "season": 1,
+     "stream": {
+      "type": "mp4",
+      "url": "https://archive.org/download/enter_the_lone_ranger/enter_the_lone_ranger_512kb.mp4"
+     },
+     "title": "Enter the Lone Ranger"
+    },
+    {
+     "durationMinutes": 23,
+     "episode": 4,
+     "id": "lone-ranger-s01e04",
+     "season": 1,
+     "stream": {
+      "type": "mp4",
+      "url": "https://archive.org/download/the-lone-ranger-1949-s-01-e-04-legion-of-old-timers/The%20Lone%20Ranger%201949%20%28S01E04%29%20Legion%20of%20old%20Timers.mp4"
+     },
+     "title": "Legion of Old Timers"
+    },
+    {
+     "durationMinutes": 23,
+     "episode": 5,
+     "id": "lone-ranger-s01e05",
+     "season": 1,
+     "stream": {
+      "type": "mp4",
+      "url": "https://archive.org/download/the-lone-ranger-1949-s-01-e-05-rustlers-hideout/The%20Lone%20Ranger%201949%20%28S01E05%29%20Rustlers%20Hideout.mp4"
+     },
+     "title": "Rustler's Hideout"
+    },
+    {
+     "durationMinutes": 22,
+     "episode": 6,
+     "id": "lone-ranger-s01e06",
+     "season": 1,
+     "stream": {
+      "type": "mp4",
+      "url": "https://archive.org/download/the-lone-ranger-1949-s-01-e-06-war-horse/The%20Lone%20Ranger%201949%20%28S01E06%29%20War%20Horse.mp4"
+     },
+     "title": "War Horse"
+    }
+   ],
+   "genres": [
+    "Western"
+   ],
+   "id": "lone-ranger",
+   "kind": "series",
+   "license": {
+    "note": "Public domain in the United States: copyright in these 1949 first-season episodes was not renewed, and the Archive items carry a public-domain mark. The theme is Rossini's William Tell Overture, itself public domain.",
+    "rights": "public-domain",
+    "source": "Internet Archive",
+    "sourceUrl": "https://archive.org/details/enter_the_lone_ranger"
+   },
+   "posterUrl": "https://archive.org/services/img/enter_the_lone_ranger",
+   "title": "The Lone Ranger",
+   "verified": {
+    "checked": true,
+    "httpStatus": 206,
+    "lastCheckedAt": "2026-12-06T06:25:05Z"
+   },
+   "year": 1949
+  },
+  {
+   "categoryId": "shows",
+   "description": "The Cisco Kid and his sidekick Pancho ride the border country righting wrongs, in the early color TV western starring Duncan Renaldo and Leo Carrillo.",
+   "episodes": [
+    {
+     "durationMinutes": 26,
+     "episode": 1,
+     "id": "cisco-kid-s01e01",
+     "season": 1,
+     "stream": {
+      "type": "mp4",
+      "url": "https://archive.org/download/Cisco_Kid_-_Hidden_Valley/Cisco_Kid_-_Hidden_Valley_512kb.mp4"
+     },
+     "title": "Hidden Valley"
+    },
+    {
+     "durationMinutes": 25,
+     "episode": 2,
+     "id": "cisco-kid-s01e02",
+     "season": 1,
+     "stream": {
+      "type": "mp4",
+      "url": "https://archive.org/download/Cisco_Kid_-_The_Phoney_Heiress/Cisco_Kid_-_The_Phoney_Heiress_512kb.mp4"
+     },
+     "title": "The Phoney Heiress"
+    },
+    {
+     "durationMinutes": 25,
+     "episode": 3,
+     "id": "cisco-kid-s01e03",
+     "season": 1,
+     "stream": {
+      "type": "mp4",
+      "url": "https://archive.org/download/Cisco_Kid_-_Water_Rights/Cisco_Kid_-_Water_Rights_512kb.mp4"
+     },
+     "title": "Water Rights"
+    },
+    {
+     "durationMinutes": 25,
+     "episode": 4,
+     "id": "cisco-kid-s01e04",
+     "season": 1,
+     "stream": {
+      "type": "mp4",
+      "url": "https://archive.org/download/Cisco_Kid_-_Jewelry_Holdup/Cisco_Kid_-_Jewelry_Holdup_512kb.mp4"
+     },
+     "title": "Jewelry Holdup"
+    },
+    {
+     "durationMinutes": 26,
+     "episode": 5,
+     "id": "cisco-kid-s01e05",
+     "season": 1,
+     "stream": {
+      "type": "mp4",
+      "url": "https://archive.org/download/Cisco_Kid_-_Ghost_Story/Cisco_Kid_-_Ghost_Story_512kb.mp4"
+     },
+     "title": "Ghost Story"
+    },
+    {
+     "durationMinutes": 25,
+     "episode": 6,
+     "id": "cisco-kid-s01e06",
+     "season": 1,
+     "stream": {
+      "type": "mp4",
+      "url": "https://archive.org/download/Cisco_Kid_-_Buried_Treasure/Cisco_Kid_-_Buried_Treasure_512kb.mp4"
+     },
+     "title": "Buried Treasure"
+    },
+    {
+     "durationMinutes": 25,
+     "episode": 7,
+     "id": "cisco-kid-s01e07",
+     "season": 1,
+     "stream": {
+      "type": "mp4",
+      "url": "https://archive.org/download/Cisco_Kid_-_Oil_Land/Cisco_Kid_-_Oil_Land_512kb.mp4"
+     },
+     "title": "Oil Land"
+    },
+    {
+     "durationMinutes": 24,
+     "episode": 8,
+     "id": "cisco-kid-s01e08",
+     "season": 1,
+     "stream": {
+      "type": "mp4",
+      "url": "https://archive.org/download/Cisco_Kid_-_Ghost_Town/Cisco_Kid_-_Ghost_Town_512kb.mp4"
+     },
+     "title": "Ghost Town"
+    }
+   ],
+   "genres": [
+    "Western"
+   ],
+   "id": "cisco-kid",
+   "kind": "series",
+   "license": {
+    "note": "Public domain in the United States: copyright in these episodes was not renewed, and the Archive items carry a public-domain license.",
+    "rights": "public-domain",
+    "source": "Internet Archive",
+    "sourceUrl": "https://archive.org/details/Cisco_Kid_-_Hidden_Valley"
+   },
+   "posterUrl": "https://archive.org/services/img/Cisco_Kid_-_Hidden_Valley",
+   "title": "The Cisco Kid",
+   "verified": {
+    "checked": true,
+    "httpStatus": 206,
+    "lastCheckedAt": "2026-12-06T06:25:05Z"
+   },
+   "year": 1950
+  },
+  {
+   "categoryId": "shows",
+   "description": "Richard Greene stars as Robin Hood in the classic 1950s British adventure series, outwitting the Sheriff of Nottingham with Maid Marian and the Merry Men.",
+   "episodes": [
+    {
+     "durationMinutes": 26,
+     "episode": 3,
+     "id": "adventures-of-robin-hood-s01e03",
+     "season": 1,
+     "stream": {
+      "type": "mp4",
+      "url": "https://archive.org/download/Robin_Hood_03_Dead_Or_Alive/Robin_Hood_03_Dead_Or_Alive_512kb.mp4"
+     },
+     "title": "Dead or Alive"
+    },
+    {
+     "durationMinutes": 25,
+     "episode": 4,
+     "id": "adventures-of-robin-hood-s01e04",
+     "season": 1,
+     "stream": {
+      "type": "mp4",
+      "url": "https://archive.org/download/Robin_Hood_04_Friar_Tuck/Robin_Hood_04_Friar_Tuck_512kb.mp4"
+     },
+     "title": "Friar Tuck"
+    },
+    {
+     "durationMinutes": 25,
+     "episode": 10,
+     "id": "adventures-of-robin-hood-s01e10",
+     "season": 1,
+     "stream": {
+      "type": "mp4",
+      "url": "https://archive.org/download/Robin_Hood_10_The_Ordeal/Robin_Hood_10_The_Ordeal_512kb.mp4"
+     },
+     "title": "The Ordeal"
+    },
+    {
+     "durationMinutes": 25,
+     "episode": 13,
+     "id": "adventures-of-robin-hood-s01e13",
+     "season": 1,
+     "stream": {
+      "type": "mp4",
+      "url": "https://archive.org/download/Robin_Hood_13_The_Youngest_Outlaw/Robin_Hood_13_The_Youngest_Outlaw_512kb.mp4"
+     },
+     "title": "The Youngest Outlaw"
+    },
+    {
+     "durationMinutes": 26,
+     "episode": 26,
+     "id": "adventures-of-robin-hood-s01e26",
+     "season": 1,
+     "stream": {
+      "type": "mp4",
+      "url": "https://archive.org/download/Robin_Hood_26_The_Miser/Robin_Hood_26_The_Miser_512kb.mp4"
+     },
+     "title": "The Miser"
+    },
+    {
+     "durationMinutes": 26,
+     "episode": 32,
+     "id": "adventures-of-robin-hood-s01e32",
+     "season": 1,
+     "stream": {
+      "type": "mp4",
+      "url": "https://archive.org/download/Robin_Hood_32_Secret_Mission/Robin_Hood_32_Secret_Mission_512kb.mp4"
+     },
+     "title": "Secret Mission"
+    },
+    {
+     "durationMinutes": 26,
+     "episode": 5,
+     "id": "adventures-of-robin-hood-s02e05",
+     "season": 2,
+     "stream": {
+      "type": "mp4",
+      "url": "https://archive.org/download/Robin_Hood_44_-_The_Goldmaker/Robin_Hood_44_-_The_Goldmaker_512kb.mp4"
+     },
+     "title": "The Goldmaker"
+    },
+    {
+     "durationMinutes": 26,
+     "episode": 23,
+     "id": "adventures-of-robin-hood-s02e23",
+     "season": 2,
+     "stream": {
+      "type": "mp4",
+      "url": "https://archive.org/download/Robin_Hood_62_-_Flight_from_France/Robin_Hood_62_-_Flight_from_France_512kb.mp4"
+     },
+     "title": "Flight from France"
+    }
+   ],
+   "genres": [
+    "Adventure",
+    "Family"
+   ],
+   "id": "adventures-of-robin-hood",
+   "kind": "series",
+   "license": {
+    "note": "Public domain in the United States: US copyright in these episodes was not renewed, and the Archive items carry a public-domain license.",
+    "rights": "public-domain",
+    "source": "Internet Archive",
+    "sourceUrl": "https://archive.org/details/Robin_Hood_03_Dead_Or_Alive"
+   },
+   "posterUrl": "https://archive.org/services/img/Robin_Hood_03_Dead_Or_Alive",
+   "title": "The Adventures of Robin Hood",
+   "verified": {
+    "checked": true,
+    "httpStatus": 206,
+    "lastCheckedAt": "2026-12-06T06:25:05Z"
+   },
+   "year": 1955
+  },
+  {
+   "categoryId": "shows",
+   "description": "Jackie Gleason stars as Chester A. Riley, a Brooklyn riveter whose schemes always backfire, in the original 1949-50 version of the classic sitcom.",
+   "episodes": [
+    {
+     "durationMinutes": 22,
+     "episode": 1,
+     "id": "life-of-riley-s01e01",
+     "season": 1,
+     "stream": {
+      "type": "mp4",
+      "url": "https://archive.org/download/S1E01-Life_Of_Riley-10_04_49-Tonsils_824/S1E01-Life_Of_Riley-10_04_49-Tonsils_512kb.mp4"
+     },
+     "title": "Tonsils"
+    },
+    {
+     "durationMinutes": 22,
+     "episode": 2,
+     "id": "life-of-riley-s01e02",
+     "season": 1,
+     "stream": {
+      "type": "mp4",
+      "url": "https://archive.org/download/S1E02-Life_Of_Riley-10_11_1949-Babs_and_Simon_Step_Out_793/S1E02-Life_Of_Riley-10_11_1949-Babs_and_Simon_Step_Out_512kb.mp4"
+     },
+     "title": "Babs and Simon Step Out"
+    },
+    {
+     "durationMinutes": 22,
+     "episode": 3,
+     "id": "life-of-riley-s01e03",
+     "season": 1,
+     "stream": {
+      "type": "mp4",
+      "url": "https://archive.org/download/S1E03-Life_Of_Riley-10_18_1949_-_Egberts_Chemistry_Set/S1E03-Life_Of_Riley-10_18_1949-Egberts_Chemistry_Set_512kb.mp4"
+     },
+     "title": "Egbert's Chemistry Set"
+    },
+    {
+     "durationMinutes": 22,
+     "episode": 5,
+     "id": "life-of-riley-s01e05",
+     "season": 1,
+     "stream": {
+      "type": "mp4",
+      "url": "https://archive.org/download/S1E05-Life_Of_Riley-11_01_1949_-_Nervous_Breakdown/S1E05-Life_Of_Riley-11_01_1949-Nervous_Breakdown_512kb.mp4"
+     },
+     "title": "Nervous Breakdown"
+    },
+    {
+     "durationMinutes": 23,
+     "episode": 10,
+     "id": "life-of-riley-s01e10",
+     "season": 1,
+     "stream": {
+      "type": "mp4",
+      "url": "https://archive.org/download/S1E10-Life_Of_Riley_-_12_06_1949_-_Night_School/S1E10-Life_Of_Riley-12_06_1949-Night_School_512kb.mp4"
+     },
+     "title": "Night School"
+    },
+    {
+     "durationMinutes": 23,
+     "episode": 13,
+     "id": "life-of-riley-s01e13",
+     "season": 1,
+     "stream": {
+      "type": "mp4",
+      "url": "https://archive.org/download/S1E13-Life_Of_Riley-12_27_1949_-_The_Boarder/S1E13-Life_Of_Riley-12_27_1949-The_Boarder_512kb.mp4"
+     },
+     "title": "The Boarder"
+    },
+    {
+     "durationMinutes": 23,
+     "episode": 20,
+     "id": "life-of-riley-s01e20",
+     "season": 1,
+     "stream": {
+      "type": "mp4",
+      "url": "https://archive.org/download/S1E20-Life_Of_Riley-02_14_1950_-_Valentines_Day/S1E20-Life_Of_Riley-02_14_1950-Valentines_Day_512kb.mp4"
+     },
+     "title": "Valentine's Day"
+    },
+    {
+     "durationMinutes": 23,
+     "episode": 21,
+     "id": "life-of-riley-s01e21",
+     "season": 1,
+     "stream": {
+      "type": "mp4",
+      "url": "https://archive.org/download/S1E21-Life_Of_Riley-02_21_1950_-_Home_Sweet_Home/S1E21-Life_Of_Riley-02_21_1950-Home_Sweet_Home_512kb.mp4"
+     },
+     "title": "Home Sweet Home"
+    }
+   ],
+   "genres": [
+    "Comedy",
+    "Family"
+   ],
+   "id": "life-of-riley",
+   "kind": "series",
+   "license": {
+    "note": "Public domain in the United States: the 1949-50 Jackie Gleason season is public domain (copyright not renewed), and the Archive items carry a public-domain license.",
+    "rights": "public-domain",
+    "source": "Internet Archive",
+    "sourceUrl": "https://archive.org/details/S1E01-Life_Of_Riley-10_04_49-Tonsils_824"
+   },
+   "posterUrl": "https://archive.org/services/img/S1E01-Life_Of_Riley-10_04_49-Tonsils_824",
+   "title": "The Life of Riley",
+   "verified": {
+    "checked": true,
+    "httpStatus": 206,
+    "lastCheckedAt": "2026-12-06T06:25:05Z"
+   },
+   "year": 1949
+  },
+  {
+   "categoryId": "shows",
+   "description": "Lucille Ball as widowed Lucy Carmichael, raising two kids and working at the bank, in the public-domain fifth-season episodes of her 1960s sitcom.",
+   "episodes": [
+    {
+     "durationMinutes": 25,
+     "episode": 1,
+     "id": "the-lucy-show-s05e01",
+     "season": 5,
+     "stream": {
+      "type": "mp4",
+      "url": "https://archive.org/download/TheLucyShow5x0191266LucyAndGeorgeBurns/TheLucyShow_5x01_9-12-66_LucyandGeorgeBurns.mp4"
+     },
+     "title": "Lucy and George Burns"
+    },
+    {
+     "durationMinutes": 25,
+     "episode": 5,
+     "id": "the-lucy-show-s05e05",
+     "season": 5,
+     "stream": {
+      "type": "mp4",
+      "url": "https://archive.org/download/19661010S5Ep05LucyAndTheRingADingRing/1966-10-10-s5-ep05-Lucy-and-the-Ring-a-Ding-Ring.mp4"
+     },
+     "title": "Lucy and the Ring-a-Ding Ring"
+    },
+    {
+     "durationMinutes": 26,
+     "episode": 9,
+     "id": "the-lucy-show-s05e09",
+     "season": 5,
+     "stream": {
+      "type": "mp4",
+      "url": "https://archive.org/download/19661114S5Ep09LucyGetsCaughtUpInTheDraft/1966-11-14-s5-ep09-Lucy-Gets-Caught-Up-in-the-Draft.mp4"
+     },
+     "title": "Lucy Gets Caught Up in the Draft"
+    }
+   ],
+   "genres": [
+    "Comedy"
+   ],
+   "id": "the-lucy-show",
+   "kind": "series",
+   "license": {
+    "note": "Public domain in the United States: these season-5 episodes fell into the public domain (copyright not renewed) and are widely distributed as public domain; the Archive items carry a public-domain mark. Not I Love Lucy, which remains copyrighted.",
+    "rights": "public-domain",
+    "source": "Internet Archive",
+    "sourceUrl": "https://archive.org/details/TheLucyShow5x0191266LucyAndGeorgeBurns"
+   },
+   "posterUrl": "https://archive.org/services/img/TheLucyShow5x0191266LucyAndGeorgeBurns",
+   "title": "The Lucy Show",
+   "verified": {
+    "checked": true,
+    "httpStatus": 206,
+    "lastCheckedAt": "2026-12-06T06:25:05Z"
+   },
+   "year": 1962
+  },
+  {
+   "categoryId": "shows",
+   "description": "Gail Davis stars as sharpshooter Annie Oakley, keeping the peace in the town of Diablo with her brother Tagg.",
+   "episodes": [
+    {
+     "durationMinutes": 24,
+     "episode": 1,
+     "id": "annie-oakley-s01e01",
+     "season": 1,
+     "stream": {
+      "type": "mp4",
+      "url": "https://archive.org/download/Annie_Oakley_Sharp_Shootin_Annie/Annie_Oakley__Sharp_Shootin_Annie_512kb.mp4"
+     },
+     "title": "Sharp Shootin' Annie"
+    },
+    {
+     "durationMinutes": 26,
+     "episode": 2,
+     "id": "annie-oakley-s01e02",
+     "season": 1,
+     "stream": {
+      "type": "mp4",
+      "url": "https://archive.org/download/Annie_Oakley_Hard_Rock_Trail/Annie_Oakley__Hard_Rock_Trail_512kb.mp4"
+     },
+     "title": "Hard Rock Trail"
+    }
+   ],
+   "genres": [
+    "Western"
+   ],
+   "id": "annie-oakley",
+   "kind": "series",
+   "license": {
+    "note": "Public domain in the United States: copyright in these episodes was not renewed, and the Archive items carry a public-domain license.",
+    "rights": "public-domain",
+    "source": "Internet Archive",
+    "sourceUrl": "https://archive.org/details/Annie_Oakley_Sharp_Shootin_Annie"
+   },
+   "posterUrl": "https://archive.org/services/img/Annie_Oakley_Sharp_Shootin_Annie",
+   "title": "Annie Oakley",
+   "verified": {
+    "checked": true,
+    "httpStatus": 206,
+    "lastCheckedAt": "2026-12-06T06:25:05Z"
+   },
+   "year": 1954
   }
  ],
  "minAppVersionCode": 1,
